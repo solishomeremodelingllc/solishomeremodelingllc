@@ -12,7 +12,73 @@
     h1{color:#1748ee}a{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:999px;
       background:#12d7ce;color:#082b68;text-decoration:none;font-weight:800;min-height:44px;box-sizing:border-box}
     @media(max-width:560px){main{padding:30px 22px}}
+  .language-switch {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.language-switch button {
+  padding: 8px 12px;
+  border: 1px solid #1748ee;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  background: white;
+  color: #1748ee;
+}
+
+.language-switch button.active {
+  background: #1748ee;
+  color: white;
+}
   </style>
 </head>
-<body><main><h1>Thank you!</h1><p>Your project inquiry has been submitted. Solis Home Remodeling LLC appreciates you reaching out. Every request is answered the same day.</p><a href="/">Return to the website</a></main></body>
+<body><main><div class="language-switch">
+  <button type="button" id="englishBtn" class="active">English</button>
+  <button type="button" id="spanishBtn">Español</button>
+</div>
+<h1>Thank you!</h1><p>Your project inquiry has been submitted. Solis Home Remodeling LLC appreciates you reaching out. Every request is answered the same day.</p><a href="/">Return to the website</a></main>
+<script>
+(function () {
+  var englishBtn = document.getElementById("englishBtn");
+  var spanishBtn = document.getElementById("spanishBtn");
+  var title = document.querySelector("h1");
+  var message = document.querySelector("main p");
+  var link = document.querySelector("main a");
+
+  var english = {
+    title: "Thank you!",
+    message: "Your project inquiry has been submitted. Solis Home Remodeling LLC appreciates you reaching out. Every request is answered the same day.",
+    link: "Return to the website"
+  };
+
+  var spanish = {
+    title: "¡Gracias!",
+    message: "Tu solicitud de proyecto ha sido enviada. Solis Home Remodeling LLC agradece que te hayas comunicado con nosotros. Respondemos a todas las solicitudes el mismo día.",
+    link: "Volver al sitio web"
+  };
+
+  function changeLanguage(useSpanish) {
+    var text = useSpanish ? spanish : english;
+    title.textContent = text.title;
+    message.textContent = text.message;
+    link.textContent = text.link;
+
+    englishBtn.classList.toggle("active", !useSpanish);
+    spanishBtn.classList.toggle("active", useSpanish);
+    document.documentElement.lang = useSpanish ? "es" : "en";
+  }
+
+  englishBtn.addEventListener("click", function () {
+    changeLanguage(false);
+  });
+
+  spanishBtn.addEventListener("click", function () {
+    changeLanguage(true);
+  });
+})();
+</script>
+</body>
 </html>
