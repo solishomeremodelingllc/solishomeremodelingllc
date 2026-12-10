@@ -73,6 +73,26 @@ footer strong{color:var(--aqua)}
 .hero{padding:48px 20px}
 }
 </style>
+  .language-switch {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.language-switch button {
+  padding: 8px 12px;
+  border: 1px solid #1748ee;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  background: white;
+  color: #1748ee;
+}
+
+.language-switch button.active {
+  background: #1748ee;
+  color: white;
+}
 </head>
 <body>
 <div class="top">Solis Home Remodeling LLC · Southern Chester County, PA</div>
@@ -85,6 +105,10 @@ footer strong{color:var(--aqua)}
 <a href="/#gallery">Our Work</a>
 <a href="/#about">About</a>
 <a href="/#contact">Contact</a>
+</div>
+  <div class="language-switch">
+  <button type="button" id="englishBtn" class="active">English</button>
+  <button type="button" id="spanishBtn">Español</button>
 </div>
 </nav>
 </header>
@@ -168,5 +192,98 @@ footer strong{color:var(--aqua)}
 </section>
 </main>
 <footer>© <strong>Solis Home Remodeling LLC</strong> · Southern Chester County, Pennsylvania · <a href="tel:+16107213100">610-721-3100</a></footer>
+<script>
+(function () {
+  var translations = {
+    "Solis Home Remodeling LLC · Southern Chester County, PA": "Solis Home Remodeling LLC · Sur de Chester County, PA",
+    "Making your house feel like home": "Haciendo que tu casa se sienta como un hogar",
+    "Home": "Inicio",
+    "Services": "Servicios",
+    "Our Work": "Nuestros trabajos",
+    "About": "Nosotros",
+    "Contact": "Contacto",
+    "Bathroom remodeling": "Remodelación de baños",
+    "Bathroom Remodeling in Southern Chester County, PA": "Remodelación de baños en el sur del condado de Chester, PA",
+    "Whether you are planning a bathroom update or a more involved renovation, Solis Home Remodeling LLC can discuss your goals, the existing space, and the work you want completed. We believe clear communication helps homeowners understand the project from the beginning.": "Ya sea que estés planeando actualizar tu baño o realizar una remodelación más completa, Solis Home Remodeling LLC puede hablar contigo sobre tus objetivos, el espacio actual y el trabajo que deseas realizar. Creemos que una comunicación clara ayuda a los propietarios a entender el proyecto desde el principio.",
+    "Request an Estimate": "Solicitar una cotización",
+    "Call 610-721-3100": "Llamar al 610-721-3100",
+    "Text Us": "Envíanos un mensaje",
+    "Plan a bathroom that works for your home": "Planea un baño que funcione para tu hogar",
+    "Every bathroom is different. The right scope depends on the room's layout, existing finishes, condition, and the changes you want to make. We encourage homeowners to explain what is not working and what they would like the finished space to do better.": "Cada baño es diferente. El alcance del trabajo depende de la distribución, los acabados existentes, la condición del espacio y los cambios que deseas realizar. Te animamos a explicar qué no está funcionando y qué te gustaría mejorar.",
+    "Bathroom renovation and remodeling projects": "Proyectos de renovación y remodelación de baños",
+    "Tile work and flooring updates": "Instalación de azulejos y mejoras de pisos",
+    "Drywall repair and patching": "Reparación y resane de paneles de yeso",
+    "Painting and finish work": "Pintura y acabados",
+    "Fixture-area updates and related home improvements": "Actualizaciones de áreas de accesorios y mejoras relacionadas del hogar",
+    "Discuss the scope before work begins": "Hablemos del alcance antes de comenzar el trabajo",
+    "A useful estimate starts with understanding the existing bathroom and the planned changes. Share the room dimensions, a list of requested work, and photos of the current space when you reach out. Any concealed damage or additional work discovered after demolition should be discussed before proceeding.": "Una buena cotización comienza por entender el baño actual y los cambios planeados. Comparte las dimensiones del espacio, una lista del trabajo solicitado y fotos del baño actual cuando te comuniques con nosotros. Cualquier daño oculto o trabajo adicional descubierto después de la demolición debe hablarse antes de continuar.",
+    "Review the requested improvements": "Revisar las mejoras solicitadas",
+    "Discuss materials and finish selections": "Hablar sobre los materiales y acabados",
+    "Clarify what is included in the project": "Aclarar qué incluye el proyecto",
+    "Discuss schedule and next steps": "Hablar sobre el calendario y los siguientes pasos",
+    "Bathroom remodeling near you": "Remodelación de baños cerca de ti",
+    "We serve Southern Chester County, Pennsylvania, and nearby communities. Contact us with your township and project details so we can discuss availability and whether the project is within our service area.": "Atendemos el sur del condado de Chester, Pennsylvania, y las comunidades cercanas. Comunícate con nosotros e indícanos tu municipio y los detalles del proyecto para hablar sobre disponibilidad y confirmar si está dentro de nuestra área de servicio.",
+    "Oxford": "Oxford",
+    "Lincoln University": "Lincoln University",
+    "West Grove": "West Grove",
+    "Avondale": "Avondale",
+    "Kennett Square": "Kennett Square",
+    "Cochranville and nearby communities": "Cochranville y comunidades cercanas",
+    "Common questions": "Preguntas frecuentes",
+    "Can I request an estimate before choosing all the materials?": "¿Puedo solicitar una cotización antes de elegir todos los materiales?",
+    "Yes. Contact us with the work you have in mind and any selections you have already made. We can discuss what details are needed to define the estimate.": "Sí. Comunícate con nosotros y cuéntanos qué trabajo tienes en mente y qué materiales ya has elegido. Podemos hablar sobre los detalles necesarios para preparar la cotización.",
+    "Should I send pictures of my existing bathroom?": "¿Debo enviar fotos de mi baño actual?",
+    "Photos are helpful for an initial conversation. An in-person review may still be needed to understand dimensions, existing conditions, and project details.": "Las fotos son útiles para una conversación inicial. Es posible que todavía necesitemos revisar el espacio en persona para entender las dimensiones, las condiciones actuales y los detalles del proyecto.",
+    "How do I request a bathroom remodeling estimate?": "¿Cómo solicito una cotización para remodelar mi baño?",
+    "Call or text 610-721-3100, email Solishomeremodelingllc@gmail.com, or submit the estimate form on the website.": "Llama o envía un mensaje al 610-721-3100, escribe a Solishomeremodelingllc@gmail.com o completa el formulario de cotización en el sitio web.",
+    "Let's talk about your project": "Hablemos de tu proyecto",
+    "Tell us what you need help with, where the project is located, and what you have in mind. Contact Solis Home Remodeling LLC to discuss the next step.": "Cuéntanos qué necesitas, dónde se encuentra el proyecto y qué tienes en mente. Comunícate con Solis Home Remodeling LLC para hablar sobre el siguiente paso.",
+    "Schedule an Estimate": "Programar una cotización",
+    "English": "English",
+    "Español": "Español"
+  };
+
+  var originalText = new WeakMap();
+  var spanish = false;
+
+  function changeLanguage(useSpanish) {
+    spanish = useSpanish;
+    var walker = document.createTreeWalker(
+      document.body,
+      NodeFilter.SHOW_TEXT
+    );
+    var node;
+
+    while (node = walker.nextNode()) {
+      if (!originalText.has(node)) {
+        originalText.set(node, node.nodeValue);
+      }
+
+      var original = originalText.get(node);
+      var trimmed = original.trim();
+
+      if (!trimmed) continue;
+
+      if (spanish && translations[trimmed]) {
+        node.nodeValue = original.replace(trimmed, translations[trimmed]);
+      } else {
+        node.nodeValue = original;
+      }
+    }
+
+    document.getElementById("englishBtn").classList.toggle("active", !spanish);
+    document.getElementById("spanishBtn").classList.toggle("active", spanish);
+    document.documentElement.lang = spanish ? "es" : "en";
+  }
+
+  document.getElementById("englishBtn").addEventListener("click", function () {
+    changeLanguage(false);
+  });
+
+  document.getElementById("spanishBtn").addEventListener("click", function () {
+    changeLanguage(true);
+  });
+})();
+</script>
 </body>
 </html>
