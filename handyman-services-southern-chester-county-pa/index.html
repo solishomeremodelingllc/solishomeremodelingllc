@@ -35,6 +35,27 @@ h2{font-size:clamp(1.7rem,3.5vw,2.5rem);line-height:1.15;color:#123c9a;letter-sp
 h3{color:#1744ae;margin:0 0 8px}.muted{color:var(--muted)}ul{padding-left:22px}.local{background:linear-gradient(135deg,#e9ffff,#edf1ff)}
 .cta{background:linear-gradient(110deg,#13d5ce,#4b83e9);text-align:center}.cta h2{color:#082c70}.cta p{max-width:680px;margin:0 auto 22px;color:#093b7d;font-weight:650}
 footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}footer strong{color:var(--aqua)}
+  .facebook-follow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.facebook-follow a {
+  display: inline-block;
+  background: #1877F2;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.facebook-follow a:hover {
+  background: #145DBF;
+}
 @media(max-width:680px){.grid{grid-template-columns:1fr}.nav{align-items:flex-start}.links{gap:12px;font-size:.9rem}.hero{padding:48px 20px}}
 <div class="language-switch">
   <button type="button" id="englishBtn" class="active">English</button>
@@ -88,7 +109,13 @@ footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}foot
 <section class="local"><div class="wrap"><h2>Common questions</h2><div class="grid"><article class="panel"><h3>Do you take on small handyman jobs?</h3><p class="muted">Yes. You can contact us about a single repair or a short list of smaller home projects. Share the details so we can discuss whether the work is a fit.</p></article><article class="panel"><h3>What should I include when requesting an estimate?</h3><p class="muted">Include your township, a description of the work, and any useful photos. Mention dimensions or materials if you already know them.</p></article><article class="panel"><h3>How do I get started?</h3><p class="muted">Call or text 610-721-3100, email Solishomeremodelingllc@gmail.com, or use the estimate form on the website.</p></article></div></div></section>
 <section class="cta"><div class="wrap"><h2>Let's talk about your project</h2><p>Tell us what you need help with, where the project is located, and what you have in mind. Contact Solis Home Remodeling LLC to discuss the next step.</p><a class="btn alt" href="/#estimate">Schedule an Estimate</a></div></section>
 </main>
-<footer>© <strong>Solis Home Remodeling LLC</strong> · Southern Chester County, Pennsylvania · <a href="tel:+16107213100">610-721-3100</a></footer>
+<footer>
+  © <strong>Solis Home Remodeling LLC</strong> · Southern Chester County, Pennsylvania · <a href="tel:+16107213100">610-721-3100</a>
+  <div class="facebook-follow">
+    <span>Follow us on:</span>
+    <a href="https://www.facebook.com/share/18Qu5nKSkq/" target="_blank" rel="noopener noreferrer">f Facebook</a>
+  </div>
+</footer>
 <script>
 (function () {
   var translations = {
