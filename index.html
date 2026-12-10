@@ -1083,11 +1083,16 @@
 
       if (!trimmed) continue;
 
-      if (spanish && translations[trimmed]) {
-        node.nodeValue = original.replace(trimmed, translations[trimmed]);
-      } else {
-        node.nodeValue = original;
-      }
+      if (spanish && original.includes("Serving Chester County, PA and surrounding areas")) {
+  node.nodeValue = original.replace(
+    "Serving Chester County, PA and surrounding areas",
+    "Atendemos el condado de Chester, PA y las áreas cercanas"
+  );
+} else if (spanish && translations[trimmed]) {
+  node.nodeValue = original.replace(trimmed, translations[trimmed]);
+} else {
+  node.nodeValue = original;
+}
     }
 
     var elements = document.body.querySelectorAll("*");
