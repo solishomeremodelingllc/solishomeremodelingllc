@@ -1,57 +1,356 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bathroom Remodeling in Southern Chester County, PA | Solis Home Remodeling LLC</title>
-<meta name="description" content="Planning a bathroom remodel in Southern Chester County, PA? Contact Solis Home Remodeling LLC to discuss bathroom updates, tile, flooring, drywall, and renovation work.">
-<link rel="canonical" href="https://solishomeremodelingllc.com/bathroom-remodeling-southern-chester-county-pa/">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#12d7ce">
-<script type="application/ld+json">{
-  "@context":"https://schema.org",
-  "@type":"Service",
-  "name":"Bathroom Remodeling in Southern Chester County, PA",
-  "provider":{"@type":"HomeAndConstructionBusiness","name":"Solis Home Remodeling LLC","url":"https://solishomeremodelingllc.com/","telephone":"+1-610-721-3100","email":"Solishomeremodelingllc@gmail.com"},
-  "areaServed":["Southern Chester County, Pennsylvania","Oxford, Pennsylvania","Lincoln University, Pennsylvania","West Grove, Pennsylvania","Avondale, Pennsylvania","Kennett Square, Pennsylvania"],
-  "url":"https://solishomeremodelingllc.com/bathroom-remodeling-southern-chester-county-pa/"
-}</script>
-<style>
-:root{--aqua:#12d7ce;--blue:#1748ee;--ink:#10264d;--muted:#52657c;--pale:#efffff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6fcff;color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:inherit;text-decoration:none}.top{background:linear-gradient(100deg,var(--aqua),#35b9df 55%,#5c7ce9);padding:8px 16px;text-align:center;font-weight:800;color:#06275a}
-header{background:#fff;border-bottom:1px solid #dceaff}.nav{max-width:1100px;margin:auto;padding:12px 22px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.brand{font-weight:900;color:var(--blue);font-size:1.1rem}.brand small{display:block;color:var(--muted);font-size:.78rem;font-weight:650}
-.links{display:flex;gap:18px;flex-wrap:wrap;font-weight:750}.links a:hover{color:var(--blue)}
-.hero{background:linear-gradient(135deg,#16d8cf,#39bde1 48%,#6377e9);padding:64px 22px}.wrap{max-width:1000px;margin:auto}
-.eyebrow{display:inline-block;padding:6px 12px;border-radius:99px;background:#ffffff55;border:1px solid #ffffff88;color:#073b83;font-weight:850;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
-h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.05;letter-spacing:-.045em;color:#092b69;margin:18px 0}
-.hero p{max-width:760px;font-size:1.12rem;color:#073a78;font-weight:650}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;padding:12px 20px;border-radius:99px;background:linear-gradient(110deg,var(--aqua),#58d7ed);color:#082b68;font-weight:850;box-shadow:0 6px 0 #1949df}
-.btn.alt{background:#fff;box-shadow:none;border:2px solid #c5d9ff}
-main section{padding:54px 22px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.panel{background:#fff;border:1px solid #d8efff;border-radius:20px;padding:24px;box-shadow:0 8px 24px #194ba010}
-h2{font-size:clamp(1.7rem,3.5vw,2.5rem);line-height:1.15;color:#123c9a;letter-spacing:-.035em;margin:0 0 16px}
-h3{color:#1744ae;margin:0 0 8px}.muted{color:var(--muted)}ul{padding-left:22px}.local{background:linear-gradient(135deg,#e9ffff,#edf1ff)}
-.cta{background:linear-gradient(110deg,#13d5ce,#4b83e9);text-align:center}.cta h2{color:#082c70}.cta p{max-width:680px;margin:0 auto 22px;color:#093b7d;font-weight:650}
-footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}footer strong{color:var(--aqua)}
-@media(max-width:680px){.grid{grid-template-columns:1fr}.nav{align-items:flex-start}.links{gap:12px;font-size:.9rem}.hero{padding:48px 20px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Some Home Remodeling — dependable home improvement, repairs, and remodeling.">
+  <title>Some Home Remodeling | Making Your House Feel Like Home</title>
+  <style>
+    :root {
+      --aqua: #12d7ce;
+      --teal: #00c9c4;
+      --blue: #1748ee;
+      --indigo: #4d55e9;
+      --sky: #35b9df;
+      --pale: #efffff;
+      --ink: #10264d;
+      --muted: #52657c;
+      --white: #fff;
+      --shadow: 0 18px 45px rgba(20, 55, 140, .14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f6fcff; line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      background: linear-gradient(100deg, var(--aqua), var(--sky) 55%, #5c7ce9);
+      color: #06275a; text-align: center; padding: 8px 16px; font-size: .9rem; font-weight: 750;
+    }
+    header {
+      position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94);
+      backdrop-filter: blur(12px); border-bottom: 1px solid #dceaff;
+    }
+    .nav {
+      max-width: 1160px; margin: auto; padding: 10px 22px;
+      display: flex; align-items: center; justify-content: space-between; gap: 22px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand img { width: 74px; height: 64px; object-fit: contain; }
+    .brand strong { font-size: 1rem; line-height: 1.15; color: var(--blue); }
+    .brand span { display: block; color: var(--muted); font-size: .72rem; font-weight: 650; margin-top: 3px; }
+    .links { display: flex; align-items: center; gap: 26px; font-weight: 700; font-size: .92rem; }
+    .links a:hover { color: var(--blue); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 21px; border-radius: 999px; font-weight: 800; border: 0;
+      background: linear-gradient(110deg, var(--aqua), #58d7ed);
+      color: #082b68; box-shadow: 0 7px 0 #1949df; transition: transform .15s, box-shadow .15s;
+    }
+    .btn:hover { transform: translateY(2px); box-shadow: 0 5px 0 #1949df; }
+    .btn.secondary { background: white; box-shadow: none; border: 2px solid #c5d9ff; }
+    .hero {
+      overflow: hidden; position: relative; isolation: isolate;
+      background: linear-gradient(135deg, #16d8cf 0%, #39bde1 48%, #6377e9 100%);
+      padding: 74px 22px 86px;
+    }
+    .hero:before, .hero:after {
+      content: ""; position: absolute; z-index: -1; border: 2px solid rgba(255,255,255,.25);
+      border-radius: 50%;
+    }
+    .hero:before { width: 390px; height: 390px; right: -100px; top: -170px; }
+    .hero:after { width: 270px; height: 270px; left: -130px; bottom: -160px; }
+    .hero-inner {
+      max-width: 1160px; margin: auto; display: grid; grid-template-columns: 1.1fr .9fr;
+      align-items: center; gap: 45px;
+    }
+    .eyebrow {
+      display: inline-block; padding: 7px 13px; border-radius: 999px;
+      background: rgba(255,255,255,.24); border: 1px solid rgba(255,255,255,.48);
+      color: #073b83; font-weight: 850; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase;
+    }
+    h1 { font-size: clamp(2.7rem, 5.5vw, 4.8rem); line-height: 1.02; letter-spacing: -.055em; margin: 20px 0; color: #092b69; }
+    .hero p { font-size: 1.12rem; max-width: 590px; color: #073a78; font-weight: 600; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 30px; }
+    .hero-logo {
+      background: rgba(255,255,255,.92); border: 5px solid rgba(255,255,255,.55);
+      border-radius: 34px; padding: 18px; box-shadow: 0 24px 60px rgba(15,43,130,.22);
+      transform: rotate(1.5deg);
+    }
+    .hero-logo img { width: 100%; display: block; border-radius: 18px; }
+    section { padding: 82px 22px; }
+    .wrap { max-width: 1160px; margin: auto; }
+    .section-head { max-width: 700px; margin: 0 auto 42px; text-align: center; }
+    .section-head .eyebrow { background: #e4fbff; border-color: #c6f3f7; color: var(--blue); }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -.04em; color: #123c9a; margin: 15px 0; }
+    .section-head p { color: var(--muted); font-size: 1.05rem; margin: 0; }
+    .services { background: white; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card {
+      padding: 28px; border-radius: 22px; background: #f5fdff; border: 1px solid #d8efff;
+      box-shadow: 0 8px 24px rgba(25,75,160,.06);
+    }
+    .icon {
+      width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--aqua), #80e6f2); color: #1244c6; font-size: 1.6rem;
+      box-shadow: 4px 4px 0 #3558ed; margin-bottom: 20px;
+    }
+    .card h3 { margin: 0 0 8px; color: #1744ae; font-size: 1.2rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .about {
+      background: linear-gradient(135deg, #e9ffff, #edf1ff);
+    }
+    .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 55px; align-items: center; }
+    .house-art {
+      min-height: 310px; border-radius: 30px; display: grid; place-items: center;
+      background: linear-gradient(145deg, #19d8cf, #4e7ee9); box-shadow: var(--shadow);
+      color: white; font-size: 7rem;
+    }
+    .about-copy p { color: var(--muted); font-size: 1.05rem; }
+    .ticks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 25px 0; }
+    .ticks span { font-weight: 750; color: #1744ae; }
+    .ticks span:before { content: "✓"; display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #c9fbf5; margin-right: 8px; }
+    .cta { padding: 65px 22px; background: linear-gradient(110deg, #13d5ce, #4b83e9); text-align: center; }
+    .cta h2 { color: #082c70; }
+    .cta p { color: #093b7d; font-weight: 650; margin: 0 auto 25px; max-width: 620px; }
+    .contact { background: white; }
+    .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 40px; }
+    .contact-info { padding: 30px; border-radius: 24px; background: #effcff; border: 1px solid #d7f0ff; }
+    .contact-info h3 { color: #1744ae; margin-top: 0; }
+    .contact-info p { color: var(--muted); }
+    .contact-line { margin: 18px 0; font-weight: 750; color: #1744ae; }
+    form { display: grid; gap: 14px; }
+    input, textarea {
+      width: 100%; border: 1px solid #cbdcf2; border-radius: 12px; padding: 14px 15px;
+      font: inherit; background: #fbfeff; color: var(--ink);
+    }
+    textarea { min-height: 135px; resize: vertical; }
+    input:focus, textarea:focus { outline: 3px solid #c7f8f5; border-color: #3d71ed; }
+    form .btn { cursor: pointer; font: inherit; }
+    .form-note { font-size: .82rem; color: #6b7b91; margin: 0; }
+    footer { padding: 28px 22px; background: #102d79; color: #dceaff; text-align: center; }
+    footer strong { color: var(--aqua); }
+
+    .gallery { background: #f5fdff; }
+    .gallery-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .gallery-slot { min-height:210px; border:2px dashed #9dc9ee; border-radius:20px; background:linear-gradient(145deg,#e5ffff,#edf1ff); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:18px; color:#31558d; }
+    .gallery-slot strong { color:#1744ae; }
+    .gallery-slot span { font-size:.88rem; color:#60748c; }
+    .estimate-section { background:linear-gradient(135deg,#e9ffff,#edf1ff); }
+    .estimate-panel { max-width:760px; margin:auto; padding:30px; background:white; border:1px solid #d8efff; border-radius:24px; box-shadow:var(--shadow); }
+    .estimate-form { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .estimate-form label { display:grid; gap:6px; font-weight:750; color:#1744ae; }
+    .estimate-form label.full { grid-column:1/-1; }
+    .estimate-form input,.estimate-form textarea { min-width:0; }
+    .estimate-form button { justify-self:start; cursor:pointer; font:inherit; }
+    @media(max-width:700px) { .gallery-grid{grid-template-columns:1fr 1fr;} .estimate-form{grid-template-columns:1fr;} .estimate-form label.full{grid-column:auto;} }
+    @media(max-width:440px) { .gallery-grid{grid-template-columns:1fr;} .estimate-panel{padding:20px;} }
+
+
+    .owner-mark { min-height:310px; border-radius:30px; display:grid; place-items:center; background:linear-gradient(145deg,#19d8cf,#4e7ee9); box-shadow:var(--shadow); color:#fff; font-size:clamp(5rem,12vw,8rem); font-weight:900; letter-spacing:-.08em; text-shadow:5px 5px 0 #1748ee; }
+    .project-photo { margin:0; overflow:hidden; border-radius:20px; background:#fff; border:1px solid #d8efff; box-shadow:0 8px 24px rgba(25,75,160,.09); }
+    .project-photo img { display:block; width:100%; height:290px; object-fit:cover; }
+    .project-photo figcaption { padding:13px 16px; color:#1744ae; font-weight:800; }
+    @media(max-width:700px) { .project-photo img { height:240px; } .owner-mark { min-height:220px; } }
+
+    .mobile-cta { display: none; }
+    @media (max-width: 800px) {
+      .links { gap: 13px; font-size: .82rem; }
+      .links .btn { padding: 10px 13px; }
+      .hero-inner, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .hero-inner { gap: 34px; }
+      .hero-logo { max-width: 500px; margin: auto; }
+      .house-art { min-height: 220px; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .nav { padding: 8px 14px; }
+      .brand img { width: 54px; height: 50px; }
+      .brand strong { font-size: .84rem; }
+      .links a:not(.btn) { display: none; }
+      .links .btn { font-size: .8rem; }
+      .hero { padding: 55px 18px 65px; }
+      section { padding: 62px 18px; }
+      .cards { grid-template-columns: 1fr; }
+      .ticks { grid-template-columns: 1fr; }
+      .mobile-cta { display: block; position: fixed; bottom: 12px; left: 12px; right: 12px; z-index: 20; text-align: center; }
+      footer { padding-bottom: 85px; }
+    }
+  </style>
 </head>
 <body>
-<div class="top">Solis Home Remodeling LLC · Southern Chester County, PA</div>
-<header><nav class="nav" aria-label="Main navigation">
-<a class="brand" href="/">Solis Home Remodeling LLC<small>Making your house feel like home</small></a>
-<div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/#gallery">Our Work</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
-</nav></header>
-<main>
-<section class="hero"><div class="wrap">
-<span class="eyebrow">Bathroom remodeling</span><h1>Bathroom Remodeling in Southern Chester County, PA</h1>
-<p>Whether you are planning a bathroom update or a more involved renovation, Solis Home Remodeling LLC can discuss your goals, the existing space, and the work you want completed. We believe clear communication helps homeowners understand the project from the beginning.</p>
-<div class="actions"><a class="btn" href="/#estimate">Request an Estimate</a><a class="btn alt" href="tel:+16107213100">Call 610-721-3100</a><a class="btn alt" href="sms:+16107213100">Text Us</a></div>
-</div></section>
-<section><div class="wrap"><h2>Plan a bathroom that works for your home</h2><p>Every bathroom is different. The right scope depends on the room's layout, existing finishes, condition, and the changes you want to make. We encourage homeowners to explain what is not working and what they would like the finished space to do better.</p><ul><li>Bathroom renovation and remodeling projects</li><li>Tile work and flooring updates</li><li>Drywall repair and patching</li><li>Painting and finish work</li><li>Fixture-area updates and related home improvements</li></ul></div></section><section><div class="wrap"><h2>Discuss the scope before work begins</h2><p>A useful estimate starts with understanding the existing bathroom and the planned changes. Share the room dimensions, a list of requested work, and photos of the current space when you reach out. Any concealed damage or additional work discovered after demolition should be discussed before proceeding.</p><ul><li>Review the requested improvements</li><li>Discuss materials and finish selections</li><li>Clarify what is included in the project</li><li>Discuss schedule and next steps</li></ul></div></section><section><div class="wrap"><h2>Bathroom remodeling near you</h2><p>We serve Southern Chester County, Pennsylvania, and nearby communities. Contact us with your township and project details so we can discuss availability and whether the project is within our service area.</p><ul><li>Oxford</li><li>Lincoln University</li><li>West Grove</li><li>Avondale</li><li>Kennett Square</li><li>Cochranville and nearby communities</li></ul></div></section>
-<section class="local"><div class="wrap"><h2>Common questions</h2><div class="grid"><article class="panel"><h3>Can I request an estimate before choosing all the materials?</h3><p class="muted">Yes. Contact us with the work you have in mind and any selections you have already made. We can discuss what details are needed to define the estimate.</p></article><article class="panel"><h3>Should I send pictures of my existing bathroom?</h3><p class="muted">Photos are helpful for an initial conversation. An in-person review may still be needed to understand dimensions, existing conditions, and project details.</p></article><article class="panel"><h3>How do I request a bathroom remodeling estimate?</h3><p class="muted">Call or text 610-721-3100, email Solishomeremodelingllc@gmail.com, or submit the estimate form on the website.</p></article></div></div></section>
-<section class="cta"><div class="wrap"><h2>Let's talk about your project</h2><p>Tell us what you need help with, where the project is located, and what you have in mind. Contact Solis Home Remodeling LLC to discuss the next step.</p><a class="btn alt" href="/#estimate">Schedule an Estimate</a></div></section>
-</main>
-<footer>© <strong>Solis Home Remodeling LLC</strong> · Southern Chester County, Pennsylvania · <a href="tel:+16107213100">610-721-3100</a></footer>
-</body></html>
+  <div class="topbar">Remodeling & Handyman Work • No job too small or too big!</div>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#home" aria-label="Some Home Remodeling home">
+        <img src="assets/logo.png" alt="Some Home Remodeling logo">
+        <div><strong>SOME HOME<br>REMODELING</strong><span>Making your house feel like home</span></div>
+      </a>
+      <div class="links">
+        <a href="#services">Services</a><a href="#gallery">Our Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a class="btn" href="#estimate">Schedule an Estimate</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">Serving Chester County, PA &amp; surrounding areas</span>
+          <h1>Make your house feel like <span style="color:#fff">home.</span></h1>
+          <p>Remodeling and handyman work for projects of every size. No job too small or too big! We're here to help bring your ideas to life with care, craftsmanship, and clear communication.</p>
+          <div class="hero-actions">
+            <a class="btn" href="tel:+16107213100">Call Now</a>
+            <a class="btn secondary" href="sms:+16107213100">Text Us</a>
+            <a class="btn secondary" href="mailto:Solishomeremodelingllc@gmail.com">Email Us</a>
+            <a class="btn secondary" href="#estimate">Schedule an Estimate</a>
+          </div>
+        </div>
+        <div class="hero-logo"><img src="assets/logo.png" alt="Some Home Remodeling illustrated house logo"></div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">What we do</span>
+          <h2>Remodeling &amp; handyman work</h2>
+          <p>No job too small or too big! Tell us what your home needs and we'll work with you to understand the project and plan the next steps.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">⌂</div><h3>Remodeling</h3><p>Thoughtful home updates and renovation projects that make your living spaces work better for you.</p></article>
+          <article class="card"><div class="icon">▦</div><h3>Bathrooms</h3><p>Refresh your bathroom with practical upgrades and a clean, finished look.</p></article>
+          <article class="card"><div class="icon">▤</div><h3>Decks & Outdoor</h3><p>Improve and maintain outdoor spaces so you can enjoy them season after season.</p></article>
+          <article class="card"><div class="icon">✧</div><h3>Painting & Finishing</h3><p>Interior and exterior finishing work to give your home a fresh feel.</p></article>
+          <article class="card"><div class="icon">⚒</div><h3>Handyman Work</h3><p>Repairs, installations, maintenance, and those smaller jobs on your home improvement list.</p></article>
+          <article class="card"><div class="icon">＋</div><h3>Custom Projects</h3><p>Have something else in mind? Reach out and tell us about your project.</p></article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Our work</span>
+          <h2>Recent projects</h2>
+          <p>Take a look at some of our remodeling and handyman projects. More photos can be added here as your portfolio grows.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="project-photo"><img src="assets/deck-project.jpg" alt="Wood deck and railing project"><figcaption>Deck &amp; railing project</figcaption></figure>
+          <figure class="project-photo"><img src="assets/entry-door-project.jpg" alt="Exterior entry door project"><figcaption>Exterior entry door project</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="owner-mark" aria-label="Some Home Remodeling owner">JS</div>
+        <div class="about-copy">
+          <span class="eyebrow">Meet the owner</span>
+          <h2>Jorge Solis</h2>
+          <p>Thank you for considering Some Home Remodeling. Before opening my own business in 2025, I had the opportunity to work for several companies and build experience in the remodeling and home improvement industry. I graduated from Oxford Area High School and attended Delaware County Community College.</p>
+          <p>Starting this business means a lot to me. I’m proud to be the first in my family to start a business of my own, and I’m grateful for the opportunity to build something for my family and serve the people in my community.</p>
+          <p>My faith is an important part of my life. I believe God has led me to this line of work so I can help people, provide for my four children, and be present for them as they grow.</p>
+          <p><strong>Clear communication is key to me.</strong> I want every customer to feel heard, understand what to expect, and feel comfortable throughout the project. Whether it’s a small repair or a larger remodeling job, I’ll treat your home with care and keep communication open from start to finish.</p>
+          <div class="ticks"><span>Clear communication</span><span>Respect for your home</span><span>Careful workmanship</span><span>Locally focused service</span></div>
+          <a class="btn" href="#estimate">Schedule an Estimate</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>Ready to get started?</h2>
+        <p>Share a little about the work you're planning. We'll be happy to discuss your project and the next steps.</p>
+        <a class="btn secondary" href="#contact">Contact Some Home Remodeling</a>
+      </div>
+    </section>
+
+
+    <section class="estimate-section" id="estimate">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Schedule an estimate</span>
+          <h2>Let's talk about your project</h2>
+          <p>Send us your contact information and township. We'll get in touch to discuss your estimate.</p>
+        </div>
+        <div class="estimate-panel">
+          <form class="estimate-form" name="estimate-request" method="POST" data-netlify="true" action="/thank-you.html">
+            <input type="hidden" name="form-name" value="estimate-request">
+            <label>Your name
+              <input name="name" autocomplete="name" placeholder="Full name" required>
+            </label>
+            <label>Phone number
+              <input name="phone" type="tel" autocomplete="tel" placeholder="Best number to reach you" required>
+            </label>
+            <label>Email address
+              <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </label>
+            <label>Township
+              <input name="township" autocomplete="address-level3" placeholder="Township where you live" required>
+            </label>
+            <label class="full">Brief project description (optional)
+              <textarea name="project-details" placeholder="What work are you looking to have done?"></textarea>
+            </label>
+            <button class="btn" type="submit">Submit Estimate Request</button>
+          </form>
+          <p class="form-note">Prefer to reach out directly? Call or text 610-721-3100 or email Solishomeremodelingllc@gmail.com.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Get in touch</span>
+          <h2>Tell us about your project</h2>
+          <p>Use the details below to contact us or send a project inquiry.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Some Home Remodeling</h3>
+            <p>We'd love to hear what you have in mind.</p>
+            <div class="contact-line">📍 Serving Chester County, PA and surrounding areas</div>
+            <div class="contact-line">☎ Phone: <a href="tel:+16107213100">610-721-3100</a></div>
+            <div class="contact-line">💬 Text: <a href="sms:+16107213100">Text 610-721-3100</a></div>
+            <div class="contact-line">✉ Email: <a href="mailto:Solishomeremodelingllc@gmail.com">Solishomeremodelingllc@gmail.com</a></div>
+            <p><strong>Call, text, or email</strong> to talk about your remodeling or handyman project.</p>
+          </div>
+          <form name="project-inquiry" method="POST" data-netlify="true" action="/thank-you.html">
+            <input type="hidden" name="form-name" value="project-inquiry">
+            <input name="name" placeholder="Your name" aria-label="Your name" required>
+            <input name="contact" placeholder="Phone or email" aria-label="Phone or email" required>
+            <input name="project" placeholder="What type of project?" aria-label="Project type">
+            <textarea name="message" placeholder="Tell us a little about the work you need..." aria-label="Project details"></textarea>
+            <button class="btn" type="submit">Prepare Inquiry</button>
+            <p class="form-note">You can also call or text 610-721-3100, or email Solishomeremodelingllc@gmail.com.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> <strong>Some Home Remodeling</strong>. All rights reserved.</footer>
+  <a class="btn mobile-cta" href="#estimate">Schedule an Estimate</a>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("inquiry").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const businessEmail = ""; // Add your business email between the quotation marks.
+      const data = new FormData(this);
+      const body = `Name: ${data.get("name")}\\nPhone or email: ${data.get("contact")}\\nProject: ${data.get("project")}\\nDetails: ${data.get("message")}`;
+      if (!businessEmail) {
+        document.getElementById("form-note").textContent =
+          "To activate email inquiries, add your business email in the website code (search for businessEmail).";
+        return;
+      }
+      window.location.href = `mailto:${businessEmail}?subject=${encodeURIComponent("Website project inquiry")}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
+</body>
+</html>
