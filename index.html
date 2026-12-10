@@ -909,77 +909,141 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
+
 <script>
 (function () {
   var translations = {
+    "English": "English",
+    "Español": "Español",
     "Services": "Servicios",
     "Handyman Services": "Servicios de mantenimiento",
     "Bathroom Remodeling": "Remodelación de baños",
     "Our Work": "Nuestros trabajos",
-    "About": "Acerca de nosotros",
+    "About": "Nosotros",
     "Reviews": "Reseñas",
     "Contact": "Contacto",
-    "Schedule an Estimate": "Solicitar presupuesto",
+    "Schedule an Estimate": "Solicitar una cotización",
+    "Licensed & Insured": "Con licencia y asegurados",
+    "Licensed & insured": "Con licencia y asegurados",
+    "PA License #PA200311": "Licencia de PA #PA200311",
+    "Requests answered same day": "Respondemos el mismo día",
+    "Making your house feel like home": "Hacemos que tu casa se sienta como un hogar",
     "Make your house feel like": "Haz que tu casa se sienta como",
-"home.": "hogar.",
-    "Remodeling and handyman work for projects of every size. No job too small or too big! We're here to help bring your ideas to life with care, craftsmanship, and clear communication.": "Remodelaciones y trabajos de mantenimiento para proyectos de cualquier tamaño. ¡Ningún trabajo es demasiado pequeño ni demasiado grande! Estamos aquí para hacer realidad tus ideas con cuidado, calidad y comunicación clara.",
+    "home.": "hogar.",
+    "Remodeling and handyman work for projects of every size. No job too small or too big! We're here to help bring your ideas to life with care, craftsmanship, and clear communication.": "Remodelaciones y mantenimiento del hogar para proyectos de cualquier tamaño. ¡Ningún trabajo es demasiado pequeño ni demasiado grande! Estamos aquí para hacer realidad tus ideas con cuidado, calidad y comunicación clara.",
     "Call Now": "Llamar ahora",
     "Text Us": "Envíanos un mensaje",
     "Email Us": "Envíanos un correo",
-    "Licensed & insured": "Con licencia y asegurados",
     "Same-day replies": "Respuestas el mismo día",
+    "Every request is answered the same day": "Respondemos todas las solicitudes el mismo día",
+    "Mon–Fri 8:00 AM – 6:00 PM": "Lun–Vie 8:00 a. m. – 6:00 p. m.",
+    "Sat 8:00 AM – 12:00 PM · Closed Sunday": "Sáb 8:00 a. m. – 12:00 p. m. · Cerrado el domingo",
     "What we do": "Nuestros servicios",
     "Remodeling & handyman work": "Remodelaciones y mantenimiento del hogar",
     "No job too small or too big!": "¡Ningún trabajo es demasiado pequeño ni demasiado grande!",
+    "Tell us what your home needs and we'll work with you to understand the project and plan the next steps.": "Cuéntanos qué necesita tu hogar y trabajaremos contigo para entender el proyecto y planificar los siguientes pasos.",
     "Remodels": "Remodelaciones",
     "Bathroom Remodels": "Remodelaciones de baños",
+    "Showers, tub surrounds, tile, vanities, fixtures and glass doors, from a quick refresh to a full renovation.": "Duchas, paredes para bañeras, azulejos, tocadores, accesorios y puertas de vidrio, desde una renovación sencilla hasta una remodelación completa.",
     "Kitchen Remodels": "Remodelaciones de cocinas",
+    "Cabinets, countertops, backsplashes, lighting and finishes that make your kitchen easier and nicer to use.": "Gabinetes, encimeras, salpicaderos, iluminación y acabados para que tu cocina sea más práctica y bonita.",
     "Basement Remodels": "Remodelaciones de sótanos",
+    "Turn unfinished space into living space with framing, drywall, electrical, flooring and paint.": "Convierte un espacio sin terminar en un área habitable con estructura, paneles de yeso, electricidad, pisos y pintura.",
     "Trades & repairs": "Reparaciones y otros trabajos",
     "Tile": "Azulejos y baldosas",
+    "Floors, showers, tub surrounds and backsplashes, set level and finished clean.": "Pisos, duchas, paredes para bañeras y salpicaderos, instalados nivelados y con acabados limpios.",
     "Drywall": "Paneles de yeso",
+    "New walls, patches and repairs, taped and finished ready for paint.": "Paredes nuevas, parches y reparaciones, encintados y terminados para pintar.",
     "Plumbing": "Plomería",
+    "Fixture installs, faucets, toilets, showers and plumbing repairs.": "Instalación de accesorios, grifos, inodoros, duchas y reparaciones de plomería.",
     "Electrical": "Electricidad",
+    "Outlets, switches, lighting and wiring for remodels and repairs.": "Tomacorrientes, interruptores, iluminación y cableado para remodelaciones y reparaciones.",
     "Roofing": "Techos",
+    "Roof repairs and replacements to keep your home protected.": "Reparaciones y reemplazos de techos para proteger tu hogar.",
     "Painting": "Pintura",
+    "Interior and exterior painting for a fresh, finished look.": "Pintura interior y exterior para darle a tu hogar un aspecto renovado.",
     "Decks": "Terrazas",
+    "New decks, railings, repairs and upkeep for your outdoor space.": "Terrazas nuevas, barandales, reparaciones y mantenimiento de tus espacios exteriores.",
     "Carpentry": "Carpintería",
+    "Framing, trim, doors and custom woodwork built to fit.": "Estructuras, molduras, puertas y trabajos de madera hechos a la medida.",
     "Handyman work & custom projects too.": "También hacemos mantenimiento y proyectos personalizados.",
-    "Schedule an Estimate": "Solicitar presupuesto",
+    "Repairs, installs and the smaller jobs on your list. Have something else in mind? Tell us about it.": "Reparaciones, instalaciones y esos trabajos pequeños que tienes pendientes. ¿Tienes otro proyecto en mente? Cuéntanos.",
     "Looking for a specific service?": "¿Buscas un servicio específico?",
+    "Explore our dedicated service pages:": "Conoce nuestras páginas de servicios:",
+    "Handyman Services in Southern Chester County": "Servicios de mantenimiento en el sur del condado de Chester",
+    "Bathroom Remodeling in Southern Chester County": "Remodelación de baños en el sur del condado de Chester",
     "Our work": "Nuestros trabajos",
     "Recent projects": "Proyectos recientes",
+    "Swipe or use the arrows to browse recent bathroom, kitchen, basement, tile, flooring and carpentry work. Tap a photo to see it larger.": "Desliza o usa las flechas para ver proyectos recientes de baños, cocinas, sótanos, azulejos, pisos y carpintería. Toca una foto para verla más grande.",
+    "Bathroom remodel": "Remodelación de baño",
+    "Tiled shower with glass doors": "Ducha con azulejos y puertas de vidrio",
+    "Kitchen": "Cocina",
+    "Hexagon tile backsplash & countertop": "Salpicadero de azulejos hexagonales y encimera",
+    "Slate-look tile floor": "Piso de azulejos estilo pizarra",
+    "Wall framing & electrical rough-in": "Estructura de pared e instalación eléctrica inicial",
+    "Drywall & paint, ready for trim": "Paneles de yeso y pintura, listos para molduras",
+    "Vinyl plank flooring": "Piso de tablones de vinilo",
+    "Deck & railing project": "Proyecto de terraza y barandales",
+    "Exterior entry door": "Puerta exterior de entrada",
     "Meet the owner": "Conoce al propietario",
     "Thank you for considering Solis Home Remodeling LLC.": "Gracias por considerar a Solis Home Remodeling LLC.",
-    "Jorge Solis": "Jorge Solis",
+    "Before opening my own business in 2025, I had the opportunity to work for several companies and build experience in the remodeling and home improvement industry. I graduated from Oxford Area High School and attended Delaware County Community College.": "Antes de abrir mi propio negocio en 2025, tuve la oportunidad de trabajar para varias compañías y adquirir experiencia en remodelaciones y mejoras del hogar. Me gradué de Oxford Area High School y estudié en Delaware County Community College.",
+    "Starting this business means a lot to me. I’m proud to be the first in my family to start a business of my own, and I’m grateful for the opportunity to build something for my family and serve the people in my community.": "Comenzar este negocio significa mucho para mí. Me enorgullece ser el primero de mi familia en iniciar mi propio negocio y agradezco la oportunidad de construir algo para mi familia y servir a las personas de mi comunidad.",
+    "My faith is an important part of my life. I believe God has led me to this line of work so I can help people, provide for my four children, and be present for them as they grow.": "Mi fe es una parte importante de mi vida. Creo que Dios me ha guiado a este trabajo para ayudar a las personas, mantener a mis cuatro hijos y estar presente mientras crecen.",
+    "Clear communication is key to me. I want every customer to feel heard, understand what to expect, and feel comfortable throughout the project. Whether it’s a small repair or a larger remodeling job, I’ll treat your home with care and keep communication open from start to finish.": "La comunicación clara es fundamental para mí. Quiero que cada cliente se sienta escuchado, sepa qué esperar y esté tranquilo durante todo el proyecto. Ya sea una reparación pequeña o una remodelación grande, cuidaré tu hogar y mantendré una comunicación abierta de principio a fin.",
+    "Clear communication": "Comunicación clara",
+    "Respect for your home": "Respeto por tu hogar",
+    "Careful workmanship": "Trabajo cuidadoso",
+    "Locally focused service": "Servicio local",
     "Google reviews": "Reseñas de Google",
     "See what our customers say": "Conoce la opinión de nuestros clientes",
+    "Read reviews from homeowners we've worked with on our Google profile. Had work done with us? We'd be grateful if you shared how it went.": "Lee las reseñas de los propietarios con quienes hemos trabajado en nuestro perfil de Google. ¿Hicimos algún trabajo para ti? Nos ayudaría mucho que compartieras tu experiencia.",
     "Read our Google reviews": "Leer nuestras reseñas de Google",
     "Leave us a review": "Déjanos una reseña",
     "Ready to get started?": "¿Listo para comenzar?",
-    "Share a little about the work you're planning.": "Cuéntanos un poco sobre el trabajo que tienes planeado.",
+    "Share a little about the work you're planning. Every request is answered the same day, and we'll be happy to discuss your project and the next steps.": "Cuéntanos un poco sobre el trabajo que tienes planeado. Respondemos todas las solicitudes el mismo día y con gusto hablaremos de tu proyecto y los siguientes pasos.",
     "Contact Solis Home Remodeling LLC": "Contacta a Solis Home Remodeling LLC",
+    "Schedule an estimate": "Solicitar una cotización",
     "Let's talk about your project": "Hablemos de tu proyecto",
-    "Send us your contact information and township.": "Envíanos tu información de contacto y municipio.",
+    "Send us your contact information and township. We answer every request the same day to discuss your estimate.": "Envíanos tu información de contacto y municipio. Respondemos todas las solicitudes el mismo día para hablar sobre tu cotización.",
     "Your name": "Tu nombre",
+    "Full name": "Nombre completo",
     "Phone number": "Número de teléfono",
+    "Best number to reach you": "El mejor número para contactarte",
     "Email address": "Correo electrónico",
+    "you@example.com": "tu@ejemplo.com",
     "Township": "Municipio",
+    "Township where you live": "Municipio donde vives",
     "Brief project description (optional)": "Descripción breve del proyecto (opcional)",
-    "Submit Estimate Request": "Enviar solicitud de presupuesto",
+    "What work are you looking to have done?": "¿Qué trabajo necesitas realizar?",
+    "Submit Estimate Request": "Enviar solicitud de cotización",
     "Prefer to reach out directly?": "¿Prefieres comunicarte directamente?",
     "Get in touch": "Comunícate con nosotros",
     "Tell us about your project": "Cuéntanos sobre tu proyecto",
+    "Call, text, or email us to talk about your project.": "Llámanos, envíanos un mensaje o un correo para hablar sobre tu proyecto.",
+    "We'd love to hear what you have in mind.": "Nos gustaría saber qué tienes en mente.",
+    "Serving Chester County, PA and surrounding areas": "Atendemos el condado de Chester, PA y las áreas cercanas",
+    "Phone:": "Teléfono:",
+    "Text:": "Mensaje:",
+    "Text 610-721-3100": "Enviar mensaje al 610-721-3100",
+    "Email:": "Correo electrónico:",
     "Business hours": "Horario de atención",
     "Monday – Friday": "Lunes a viernes",
     "Saturday": "Sábado",
     "Sunday": "Domingo",
+    "8:00 AM – 6:00 PM": "8:00 a. m. – 6:00 p. m.",
+    "8:00 AM – 12:00 PM": "8:00 a. m. – 12:00 p. m.",
     "Closed": "Cerrado",
     "Any request is answered the same day.": "Respondemos todas las solicitudes el mismo día.",
-    "Reviews shown from Google": "Reseñas mostradas desde Google"
+    "Reviews shown from Google": "Reseñas mostradas desde Google",
+    "Open menu": "Abrir menú",
+    "Main": "Menú principal",
+    "Solis Home Remodeling LLC home": "Inicio de Solis Home Remodeling LLC",
+    "Solis Home Remodeling LLC logo": "Logotipo de Solis Home Remodeling LLC"
   };
 
-  var original = new WeakMap();
+  var originalText = new WeakMap();
+  var originalAttributes = new WeakMap();
 
   function changeLanguage(language) {
     var spanish = language === "es";
@@ -990,20 +1054,44 @@
 
     var node;
     while (node = walker.nextNode()) {
-      if (!original.has(node)) {
-  original.set(node, node.nodeValue);
-}
-      var text = node.nodeValue.trim();
-      if (!text) continue;
+      if (!originalText.has(node)) {
+        originalText.set(node, node.nodeValue);
+      }
 
-      if (spanish && translations[text]) {
-        node.nodeValue = node.nodeValue.replace(text, translations[text]);
-      } else if (!spanish) {
-        if (original.has(node)) {
-  node.nodeValue = original.get(node);
-}
+      var original = originalText.get(node);
+      var trimmed = original.trim();
+
+      if (!trimmed) continue;
+
+      if (spanish && translations[trimmed]) {
+        node.nodeValue = original.replace(trimmed, translations[trimmed]);
+      } else {
+        node.nodeValue = original;
       }
     }
+
+    var elements = document.body.querySelectorAll("*");
+    var attributes = ["placeholder", "aria-label", "alt", "title"];
+
+    elements.forEach(function (element) {
+      attributes.forEach(function (attribute) {
+        if (!element.hasAttribute(attribute)) return;
+
+        var key = attribute;
+        var saved = originalAttributes.get(element) || {};
+        if (!(key in saved)) {
+          saved[key] = element.getAttribute(attribute);
+          originalAttributes.set(element, saved);
+        }
+
+        var originalValue = saved[key];
+        if (spanish && translations[originalValue]) {
+          element.setAttribute(attribute, translations[originalValue]);
+        } else {
+          element.setAttribute(attribute, originalValue);
+        }
+      });
+    });
 
     document.getElementById("englishBtn").classList.toggle("active", !spanish);
     document.getElementById("spanishBtn").classList.toggle("active", spanish);
