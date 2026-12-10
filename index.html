@@ -157,6 +157,27 @@
     .form-note { font-size: .82rem; color: #6b7b91; margin: 0; }
     footer { padding: 28px 22px; background: #102d79; color: #dceaff; text-align: center; }
     footer strong { color: var(--aqua); }
+    .facebook-follow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.facebook-follow a {
+  display: inline-block;
+  background: #1877F2;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.facebook-follow a:hover {
+  background: #145DBF;
+}
 
     .gallery { background: #f5fdff; }
     .estimate-section { background:linear-gradient(135deg,#e9ffff,#edf1ff); }
@@ -714,7 +735,14 @@
     </section>
   </main>
  · <a href="https://www.facebook.com/share/18Qu5nKSkq/" target="_blank" rel="noopener noreferrer">f Facebook</a>
-  <footer>© <span id="year"></span> <strong>Solis Home Remodeling LLC</strong>. All rights reserved.<span class="footer-meta">Licensed &amp; insured · PA License #PA200311</span></footer>
+ <footer>
+  © <span id="year"></span> <strong>Solis Home Remodeling LLC</strong>. All rights reserved.
+  <span class="footer-meta">Licensed &amp; insured · PA License #PA200311</span>
+  <div class="facebook-follow">
+    <span>Follow us on:</span>
+    <a href="https://www.facebook.com/share/18Qu5nKSkq/" target="_blank" rel="noopener noreferrer">f Facebook</a>
+  </div>
+</footer>
   <a class="btn mobile-cta" href="#estimate">Schedule an Estimate</a>
   <dialog class="lightbox" aria-label="Project photo">
     <figure>
