@@ -37,7 +37,37 @@ footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}foot
 @media(max-width:680px){.grid{grid-template-columns:1fr}.nav{align-items:flex-start}.links{gap:12px;font-size:.9rem}.hero{padding:48px 20px}}
 </style>
 </head>
+  <style>
+.language-switch {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background: #f5f5f5;
+}
+.language-switch button {
+  padding: 10px 16px;
+  border: 1px solid #222;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.language-switch button.active {
+  background: #222;
+  color: white;
+}
+.spanish-message {
+  text-align: center;
+  font-weight: bold;
+  padding: 8px;
+}
+</style>
 <body>
+  <div class="language-switch">
+  <button type="button" id="englishBtn" class="active">English</button>
+  <button type="button" id="spanishBtn">Español</button>
+</div>
+<div class="spanish-message">¡Se habla español!</div>
 <div class="top">Solis Home Remodeling LLC · Southern Chester County, PA</div>
 <header><nav class="nav" aria-label="Main navigation">
 <a class="brand" href="/">Solis Home Remodeling LLC<small>Making your house feel like home</small></a>
@@ -54,4 +84,113 @@ footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}foot
 <section class="cta"><div class="wrap"><h2>Let's talk about your project</h2><p>Tell us what you need help with, where the project is located, and what you have in mind. Contact Solis Home Remodeling LLC to discuss the next step.</p><a class="btn alt" href="/#estimate">Schedule an Estimate</a></div></section>
 </main>
 <footer>© <strong>Solis Home Remodeling LLC</strong> · Southern Chester County, Pennsylvania · <a href="tel:+16107213100">610-721-3100</a></footer>
+<script>
+(function () {
+  var translations = {
+    "Services": "Servicios",
+    "Handyman Services": "Servicios de mantenimiento",
+    "Bathroom Remodeling": "Remodelación de baños",
+    "Our Work": "Nuestros trabajos",
+    "About": "Acerca de nosotros",
+    "Reviews": "Reseñas",
+    "Contact": "Contacto",
+    "Schedule an Estimate": "Solicitar presupuesto",
+    "Make your house feel like home.": "Haz que tu casa se sienta como un hogar.",
+    "Remodeling and handyman work for projects of every size. No job too small or too big! We're here to help bring your ideas to life with care, craftsmanship, and clear communication.": "Remodelaciones y trabajos de mantenimiento para proyectos de cualquier tamaño. ¡Ningún trabajo es demasiado pequeño ni demasiado grande! Estamos aquí para hacer realidad tus ideas con cuidado, calidad y comunicación clara.",
+    "Call Now": "Llamar ahora",
+    "Text Us": "Envíanos un mensaje",
+    "Email Us": "Envíanos un correo",
+    "Licensed & insured": "Con licencia y asegurados",
+    "Same-day replies": "Respuestas el mismo día",
+    "What we do": "Nuestros servicios",
+    "Remodeling & handyman work": "Remodelaciones y mantenimiento del hogar",
+    "No job too small or too big!": "¡Ningún trabajo es demasiado pequeño ni demasiado grande!",
+    "Remodels": "Remodelaciones",
+    "Bathroom Remodels": "Remodelaciones de baños",
+    "Kitchen Remodels": "Remodelaciones de cocinas",
+    "Basement Remodels": "Remodelaciones de sótanos",
+    "Trades & repairs": "Reparaciones y otros trabajos",
+    "Tile": "Azulejos y baldosas",
+    "Drywall": "Paneles de yeso",
+    "Plumbing": "Plomería",
+    "Electrical": "Electricidad",
+    "Roofing": "Techos",
+    "Painting": "Pintura",
+    "Decks": "Terrazas",
+    "Carpentry": "Carpintería",
+    "Handyman work & custom projects too.": "También hacemos mantenimiento y proyectos personalizados.",
+    "Schedule an Estimate": "Solicitar presupuesto",
+    "Looking for a specific service?": "¿Buscas un servicio específico?",
+    "Our work": "Nuestros trabajos",
+    "Recent projects": "Proyectos recientes",
+    "Meet the owner": "Conoce al propietario",
+    "Thank you for considering Solis Home Remodeling LLC.": "Gracias por considerar a Solis Home Remodeling LLC.",
+    "Jorge Solis": "Jorge Solis",
+    "Google reviews": "Reseñas de Google",
+    "See what our customers say": "Conoce la opinión de nuestros clientes",
+    "Read our Google reviews": "Leer nuestras reseñas de Google",
+    "Leave us a review": "Déjanos una reseña",
+    "Ready to get started?": "¿Listo para comenzar?",
+    "Share a little about the work you're planning.": "Cuéntanos un poco sobre el trabajo que tienes planeado.",
+    "Contact Solis Home Remodeling LLC": "Contacta a Solis Home Remodeling LLC",
+    "Let's talk about your project": "Hablemos de tu proyecto",
+    "Send us your contact information and township.": "Envíanos tu información de contacto y municipio.",
+    "Your name": "Tu nombre",
+    "Phone number": "Número de teléfono",
+    "Email address": "Correo electrónico",
+    "Township": "Municipio",
+    "Brief project description (optional)": "Descripción breve del proyecto (opcional)",
+    "Submit Estimate Request": "Enviar solicitud de presupuesto",
+    "Prefer to reach out directly?": "¿Prefieres comunicarte directamente?",
+    "Get in touch": "Comunícate con nosotros",
+    "Tell us about your project": "Cuéntanos sobre tu proyecto",
+    "Business hours": "Horario de atención",
+    "Monday – Friday": "Lunes a viernes",
+    "Saturday": "Sábado",
+    "Sunday": "Domingo",
+    "Closed": "Cerrado",
+    "Any request is answered the same day.": "Respondemos todas las solicitudes el mismo día.",
+    "Reviews shown from Google": "Reseñas mostradas desde Google"
+  };
+
+  var original = new WeakMap();
+
+  function changeLanguage(language) {
+    var spanish = language === "es";
+    var walker = document.createTreeWalker(
+      document.body,
+      NodeFilter.SHOW_TEXT
+    );
+
+    var node;
+    while (node = walker.nextNode()) {
+      if (!original.has(node)) {
+  original.set(node, node.nodeValue);
+}
+      var text = node.nodeValue.trim();
+      if (!text) continue;
+
+      if (spanish && translations[text]) {
+        node.nodeValue = node.nodeValue.replace(text, translations[text]);
+      } else if (!spanish) {
+        if (original.has(node)) {
+  node.nodeValue = original.get(node);
+}
+      }
+    }
+
+    document.getElementById("englishBtn").classList.toggle("active", !spanish);
+    document.getElementById("spanishBtn").classList.toggle("active", spanish);
+    document.documentElement.lang = spanish ? "es" : "en";
+  }
+
+  document.getElementById("englishBtn").addEventListener("click", function () {
+    changeLanguage("en");
+  });
+
+  document.getElementById("spanishBtn").addEventListener("click", function () {
+    changeLanguage("es");
+  });
+})();
+</script>
 </body></html>
