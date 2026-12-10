@@ -66,6 +66,27 @@ ul{padding-left:22px}
 .cta p{max-width:680px;margin:0 auto 22px;color:#093b7d;font-weight:650}
 footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}
 footer strong{color:var(--aqua)}
+  .facebook-follow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.facebook-follow a {
+  display: inline-block;
+  background: #1877F2;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.facebook-follow a:hover {
+  background: #145DBF;
+}
 @media(max-width:680px){
 .grid{grid-template-columns:1fr}
 .nav{align-items:flex-start}
@@ -192,7 +213,13 @@ footer strong{color:var(--aqua)}
 </div>
 </section>
 </main>
-<footer>© <strong>Solis Home Remodeling LLC</strong> · Southern Chester County, Pennsylvania · <a href="tel:+16107213100">610-721-3100</a></footer>
+<footer>
+  © <strong>Solis Home Remodeling LLC</strong> · Southern Chester County, Pennsylvania · <a href="tel:+16107213100">610-721-3100</a>
+  <div class="facebook-follow">
+    <span>Follow us on:</span>
+    <a href="https://www.facebook.com/share/18Qu5nKSkq/" target="_blank" rel="noopener noreferrer">f Facebook</a>
+  </div>
+</footer>
 <script>
 (function () {
   var translations = {
