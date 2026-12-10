@@ -36,6 +36,10 @@ h3{color:#1744ae;margin:0 0 8px}.muted{color:var(--muted)}ul{padding-left:22px}.
 .cta{background:linear-gradient(110deg,#13d5ce,#4b83e9);text-align:center}.cta h2{color:#082c70}.cta p{max-width:680px;margin:0 auto 22px;color:#093b7d;font-weight:650}
 footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}footer strong{color:var(--aqua)}
 @media(max-width:680px){.grid{grid-template-columns:1fr}.nav{align-items:flex-start}.links{gap:12px;font-size:.9rem}.hero{padding:48px 20px}}
+<div class="language-switch">
+  <button type="button" id="englishBtn" class="active">English</button>
+  <button type="button" id="spanishBtn">Español</button>
+</div>
 </style>
 </head>
 <body>
@@ -43,6 +47,10 @@ footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}foot
 <header><nav class="nav" aria-label="Main navigation">
 <a class="brand" href="/">Solis Home Remodeling LLC<small>Making your house feel like home</small></a>
 <div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/#gallery">Our Work</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
+<div class="language-switch">
+  <button type="button" id="englishBtn" class="active">English</button>
+  <button type="button" id="spanishBtn">Español</button>
+</div>
 </nav></header>
 <main>
 <section class="hero"><div class="wrap">
@@ -57,4 +65,94 @@ footer{background:#102d79;color:#dceaff;text-align:center;padding:25px 18px}foot
 <section class="cta"><div class="wrap"><h2>Let's talk about your project</h2><p>Tell us what you need help with, where the project is located, and what you have in mind. Contact Solis Home Remodeling LLC to discuss the next step.</p><a class="btn alt" href="/#estimate">Schedule an Estimate</a></div></section>
 </main>
 <footer>© <strong>Solis Home Remodeling LLC</strong> · Southern Chester County, Pennsylvania · <a href="tel:+16107213100">610-721-3100</a></footer>
+<script>
+(function () {
+  var translations = {
+    "Solis Home Remodeling LLC · Southern Chester County, PA": "Solis Home Remodeling LLC · Sur de Chester County, PA",
+    "Making your house feel like home": "Haciendo que tu casa se sienta como un hogar",
+    "Home": "Inicio",
+    "Services": "Servicios",
+    "Our Work": "Nuestros trabajos",
+    "About": "Nosotros",
+    "Contact": "Contacto",
+    "Handyman services": "Servicios de mantenimiento del hogar",
+    "Handyman Services in Southern Chester County, PA": "Servicios de mantenimiento del hogar en el sur del condado de Chester, PA",
+    "From a small repair to a list of home projects, Solis Home Remodeling LLC helps homeowners with practical home improvement and repair work. Clear communication matters: tell us what needs attention and we can discuss the scope and next steps.": "Desde una pequeña reparación hasta una lista de proyectos para el hogar, Solis Home Remodeling LLC ayuda a los propietarios con mejoras y reparaciones prácticas. La comunicación clara es importante: cuéntanos qué necesitas y hablaremos sobre el trabajo y los siguientes pasos.",
+    "Request an Estimate": "Solicitar una cotización",
+    "Call 610-721-3100": "Llamar al 610-721-3100",
+    "Text Us": "Envíanos un mensaje",
+    "Help with everyday home projects": "Ayuda con proyectos cotidianos del hogar",
+    "A home repair list can include several different tasks. We welcome inquiries about individual projects as well as multiple items that can be planned together. The best way to start is to describe the work and share the township where the home is located.": "Una lista de reparaciones del hogar puede incluir diferentes tareas. Puedes contactarnos para un solo proyecto o para varios trabajos que se puedan planear juntos. La mejor manera de comenzar es describir el trabajo e indicarnos el municipio donde se encuentra la casa.",
+    "General home repairs and maintenance projects": "Reparaciones generales y mantenimiento del hogar",
+    "Drywall repairs and patching": "Reparación y resane de paneles de yeso",
+    "Interior painting": "Pintura interior",
+    "Carpentry and trim work": "Carpintería y molduras",
+    "Tile work": "Instalación de azulejos",
+    "Door and hardware projects": "Trabajos de puertas y herrajes",
+    "Deck-related work and other home improvements": "Trabajos relacionados con terrazas y otras mejoras del hogar",
+    "A straightforward process": "Un proceso sencillo",
+    "We start by listening to what you need done, clarifying the details, and discussing the work before scheduling. If a project needs an in-person look to understand its condition or scope, we can discuss arranging an estimate.": "Comenzamos escuchando lo que necesitas, aclarando los detalles y hablando sobre el trabajo antes de programarlo. Si necesitamos revisar el proyecto en persona para entender su condición o alcance, podemos coordinar una cotización.",
+    "Describe the repair or project": "Describe la reparación o el proyecto",
+    "Share photos when you contact us, if helpful": "Comparte fotos cuando nos contactes, si es posible",
+    "Include your township and preferred timing": "Indica tu municipio y cuándo te gustaría realizar el trabajo",
+    "Review the scope and estimate before work begins": "Revisar el trabajo y la cotización antes de comenzar",
+    "Serving Southern Chester County": "Atendemos el sur del condado de Chester",
+    "Solis Home Remodeling LLC serves homeowners in Southern Chester County, Pennsylvania, and nearby communities. Contact us to confirm availability for your location.": "Solis Home Remodeling LLC atiende a propietarios en el sur del condado de Chester, Pennsylvania, y comunidades cercanas. Comunícate con nosotros para confirmar disponibilidad en tu localidad.",
+    "Oxford": "Oxford",
+    "Lincoln University": "Lincoln University",
+    "West Grove": "West Grove",
+    "Avondale": "Avondale",
+    "Kennett Square": "Kennett Square",
+    "Cochranville and nearby communities": "Cochranville y comunidades cercanas",
+    "Common questions": "Preguntas frecuentes",
+    "Do you take on small handyman jobs?": "¿Aceptan trabajos pequeños de mantenimiento?",
+    "Yes. You can contact us about a single repair or a short list of smaller home projects. Share the details so we can discuss whether the work is a fit.": "Sí. Puedes contactarnos para una sola reparación o una pequeña lista de proyectos del hogar. Comparte los detalles para hablar sobre si podemos realizar el trabajo.",
+    "What should I include when requesting an estimate?": "¿Qué debo incluir al solicitar una cotización?",
+    "Include your township, a description of the work, and any useful photos. Mention dimensions or materials if you already know them.": "Incluye tu municipio, una descripción del trabajo y cualquier foto útil. Menciona las dimensiones o los materiales si ya los conoces.",
+    "How do I get started?": "¿Cómo puedo comenzar?",
+    "Call or text 610-721-3100, email Solishomeremodelingllc@gmail.com, or use the estimate form on the website.": "Llama o envía un mensaje al 610-721-3100, escribe a Solishomeremodelingllc@gmail.com o utiliza el formulario de cotización del sitio web.",
+    "Let's talk about your project": "Hablemos de tu proyecto",
+    "Tell us what you need help with, where the project is located, and what you have in mind. Contact Solis Home Remodeling LLC to discuss the next step.": "Cuéntanos qué necesitas, dónde se encuentra el proyecto y qué tienes en mente. Comunícate con Solis Home Remodeling LLC para hablar sobre el siguiente paso.",
+    "Schedule an Estimate": "Programar una cotización",
+    "English": "English",
+    "Español": "Español",
+    "Southern Chester County, Pennsylvania": "Sur del condado de Chester, Pennsylvania"
+  };
+
+  var originalText = new WeakMap();
+  var spanish = false;
+
+  function changeLanguage(useSpanish) {
+    spanish = useSpanish;
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var node;
+
+    while (node = walker.nextNode()) {
+      if (!originalText.has(node)) originalText.set(node, node.nodeValue);
+      var original = originalText.get(node);
+      var trimmed = original.trim();
+
+      if (!trimmed) continue;
+
+      if (spanish && translations[trimmed]) {
+        node.nodeValue = original.replace(trimmed, translations[trimmed]);
+      } else {
+        node.nodeValue = original;
+      }
+    }
+
+    document.getElementById("englishBtn").classList.toggle("active", !spanish);
+    document.getElementById("spanishBtn").classList.toggle("active", spanish);
+    document.documentElement.lang = spanish ? "es" : "en";
+  }
+
+  document.getElementById("englishBtn").addEventListener("click", function () {
+    changeLanguage(false);
+  });
+
+  document.getElementById("spanishBtn").addEventListener("click", function () {
+    changeLanguage(true);
+  });
+})();
+</script>
 </body></html>
